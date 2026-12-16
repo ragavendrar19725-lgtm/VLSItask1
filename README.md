@@ -57,3 +57,6 @@ Tools: Icarus Verilog 12.0; AI assistant (Claude) used for drafting.
 - An unknown `reset` is treated as not asserted by this Verilog code.
 - A missing input does not always give `x` (for example, `x & 0 = 0`).
 - Clock and reset behavior are assumptions, not supplied requirements.
+- 
+## Evidence
+EDA Playground (Icarus Verilog 12.0): https://edaplayground.com/x/DYHX
